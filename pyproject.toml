@@ -1,0 +1,11 @@
+[project]
+name="resume-classifier"
+version="0.1.0"
+dependencies=[
+    "langgraph",
+    "langgraph-ollama",
+    "langchain",
+    "pypdf",
+    "python-docx",
+    "langchain-core"
+]

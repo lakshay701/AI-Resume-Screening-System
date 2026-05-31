@@ -1,0 +1,7 @@
+{
+    "dependencies":["."],
+    "graphs":{
+        "resume_classifier":"./graph.py:build_graph"
+    },
+    "env":".env"
+}

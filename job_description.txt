@@ -1,0 +1,55 @@
+At Apple, a Data Scientist with around 2 years of experience typically enters at the ICT3 (Individual Contributor 3 / Associate-to-Mid Level) rank.
+
+Apple’s data science roles are heavily embedded within specific product, marketing, or operations teams (such as Apple Intelligence, Apple Services, or Hardware Quality Engineering) rather than existing as a generalized corporate pool. This job description is structured to reflect Apple's unique focus on user privacy, product quality, scaling machine learning systems, and "data storytelling."
+
+Job Description: Data Scientist (ICT3)
+Team: Internet Services & Ecosystem (ISE) Analytics / Product Intelligence
+
+Location: Cupertino, CA (Hybrid)
+
+Position Type: Full-Time
+
+About Apple
+We’re a diverse collective of thinkers and doers, continuously reimagining what’s possible. The people here don’t just build products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join us, and help us leave the world better than we found it.  
+
+Role Description
+The ISE Analytics team works across products and platforms to translate vast amounts of telemetry and software feature usage (including next-generation Apple Intelligence features like Writing Tools, Smart Reply, and Genmoji) into actionable insights.
+
+We are seeking a highly motivated Data Scientist with a strong foundation in statistical analysis and machine learning to help us uncover insights about how millions of customers experience our technologies. In this role, you will bridge the gap between complex data and product strategy, partnering directly with Engineering, Product Design, and Marketing to shape the future of iOS, iPadOS, and macOS features.
+
+Key Responsibilities
+Data Storytelling & Insight Generation: Analyze large-scale, complex datasets regarding user behavior and feature engagement. Translate raw data into clear, compelling narratives and actionable product recommendations without sacrificing analytical rigor.
+
+A/B Testing & Experimentation: Design, execute, and analyze rigorous A/B tests and multivariate experiments to validate new feature rollouts and algorithm updates.
+
+Model Development & Evaluation: Build and maintain predictive models, classification algorithms, and causal inference frameworks to evaluate the health and accuracy of user-facing machine learning systems (e.g., autocorrect, personalization algorithms, LLM workflows).
+
+Dashboarding & Monitoring: Design, build, and maintain automated dashboards and robust performance monitoring pipelines to track product health KPIs at scale.
+
+Cross-Functional Collaboration: Serve as a trusted data advisor to engineering and design partners, ensuring a data-informed approach to product roadmaps.
+
+Minimum Qualifications
+Education: Master’s degree in Data Science, Statistics, Computer Science, Operations Research, or a highly quantitative field; or a Bachelor's degree with equivalent practical industry experience.
+
+Experience: 2+ years of professional industry experience in a Data Science or Product Analytics role.
+
+Technical Coding Skills: Advanced proficiency in Python or R for data exploration, cleaning, and statistical modeling.
+
+Data Querying: Strong mastery of SQL to extract, wrangle, and manipulate massive datasets across distributed cloud data platforms (e.g., Spark, Snowflake, BigQuery).
+
+Data Visualization: 2+ years of hands-on experience building interactive, executive-facing dashboards in Tableau, Vertica, or using programmatic libraries (Plotly, D3.js).
+
+Statistical Rigor: Solid foundation in core statistical concepts, including hypothesis testing, regression analysis, sampling methods, and confidence intervals.
+
+Preferred Qualifications
+Experience evaluating Generative AI/LLM components or foundation model outputs (e.g., retrieval-augmented generation (RAG) tracking, prompt evaluation).
+
+Prior experience working with large-scale telemetry, software feature logs, or digital product behavior datasets.
+
+Familiarity with version control workflows using Git.
+
+Uncompromising attention to detail and a passion for advocating for the end-user experience while respecting user privacy constraints.
+
+Base Pay Range: $141,800 - $213,700 (Actual base salary depends on geographic location, specific specialized skills, and interview performance).
+
+Benefits: Comprehensive medical/dental, employee stock purchase plans (ESPP), discretionary restricted stock units (RSUs), product discounts, and tuition reimbursement.
